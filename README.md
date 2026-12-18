@@ -4,7 +4,7 @@ Flujo completo de modelado **específico de paciente** de la columna lumbar: des
 
 **Autores:** Alejandro Loturco Acevedo · Rubén Darío Caro
 **Institución:** Facultad de Ingeniería, Universidad de Antioquia, Medellín, Colombia
-**Curso:** Biomecánica Computacional, semestre 2025-2 · agosto de 2026
+**Curso:** Biomecánica Computacional, semestre 2026-2 · agosto de 2026
 
 ![Ensamble del dispositivo en L4-L5](docs/img/09_ensamble_L4_L5.jpg)
 
