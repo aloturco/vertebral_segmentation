@@ -1,0 +1,8 @@
+* text=auto
+*.stl  binary
+*.nrrd binary
+*.mix  binary
+*.f3z  binary
+*.pdf  binary
+*.png  binary
+*.jpg  binary
